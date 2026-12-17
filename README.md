@@ -7,11 +7,11 @@
 </div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,rust,java,swift,ts,js,haskell,bash,html" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,swift,haskell,bash,ts,js,html,css" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=css,react,pytorch,git,github,docker,linux,windows,apple,cmake,vscode,githubactions" />
+  <img src="https://skillicons.dev/icons?i=pytorch,git,github,githubactions,docker,linux,windows,apple,cmake,vscode,react" />
 </p>
 
 <div align="center">
